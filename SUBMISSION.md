@@ -6,7 +6,7 @@
 - **Candidate Name:** Sai Manogna
 - **Institution & Roll Identifier:** VIT-AP University – 23BCE7132
 - **GitHub Repository:** https://github.com/lingamsaimanogna/yubi-challenge-
-- **Target Commit Hash:** [Insert final commit SHA before submission]
+- **Target Commit Hash:** a6715d3fd16ed730f0f0f4d32f8fddff1cce160d
 
 ## 1. Problem Definition
 
