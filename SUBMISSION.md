@@ -1,12 +1,12 @@
-# ValuEdge – Yubi Engineering Campus Challenge
+# ValuEdge - Yubi Engineering Campus Challenge
 
 ## Submission Header
 
-- **Problem Number & Title:** Problem 2 – Illiquid Asset Valuation & Uncertainty Calibration
+- **Problem Number & Title:** Problem 2 - Illiquid Asset Valuation & Uncertainty Calibration
 - **Candidate Name:** Sai Manogna
-- **Institution & Roll Identifier:** VIT-AP University – 23BCE7132
+- **Institution & Roll Identifier:** VIT-AP University - 23BCE7132
 - **GitHub Repository:** https://github.com/lingamsaimanogna/yubi-challenge-
-- **Target Commit Hash:** [Insert final commit SHA before submission]
+- **Target Commit Hash:** Provided separately to the campus coordinator
 
 ## 1. Problem Definition
 
@@ -28,7 +28,7 @@ The frontend uses React and Tailwind CSS. A Python FastAPI backend exposes REST 
 
 For face value F, coupon payment C, periodic yield y, and n periods, bond price is:
 
-P = Σ[C/(1+y)^t] + F/(1+y)^n
+P = sum(C/(1+y)^t) + F/(1+y)^n
 
 Modified duration estimates price sensitivity to yield changes, while convexity captures the second-order effect. The implementation also reprices bonds under higher and lower yield scenarios and compares actual changes with duration-convexity approximations.
 
@@ -48,13 +48,13 @@ The local environment used Windows, Python 3.14.7, and Node.js 24.15.0.
 - Frontend production build: completed successfully in approximately 510 ms.
 - Sample batch valuation: 3 successful valuations and 0 failed rows.
 
-The historical dataset contains 11 observations for one ISIN over 106 days, with a total recorded trade value of ₹4,949 lakh. These observations support descriptive analysis only and are insufficient for statistically reliable uncertainty calibration.
+The historical dataset contains 11 observations for one ISIN over 106 days, with a total recorded trade value of INR 4,949 lakh.
 
 These are local prototype measurements, not production throughput or latency benchmarks.
 
 ## 7. Trade-Off Analysis and Scalability Limits
 
-The implementation prioritizes transparent calculations and modular engineering over complex predictive models. At 10× input volume, synchronous CSV processing and in-memory result generation could increase request time and memory usage. Asynchronous job processing, streaming CSV parsing, and persistent storage would help address these bottlenecks.
+The implementation prioritizes transparent calculations and modular engineering over complex predictive models. At 10x input volume, synchronous CSV processing and in-memory result generation could increase request time and memory usage. Asynchronous job processing, streaming CSV parsing, and persistent storage would help address these bottlenecks.
 
 The model assumes regular coupon periods and periodic compounding. Embedded options, irregular payment schedules, and empirically calibrated credit and liquidity premiums are not currently modelled.
 
