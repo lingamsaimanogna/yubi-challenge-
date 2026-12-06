@@ -1,4 +1,4 @@
-# ValuEdge - Yubi Engineering Campus Challenge
+﻿# ValuEdge - Yubi Engineering Campus Challenge
 
 ## Submission Header
 
@@ -65,3 +65,4 @@ OpenAI ChatGPT was used for coding assistance, test improvements, documentation,
 One flawed suggestion was to interpret yield-shock scenario bounds as confidence intervals. This was identified as inappropriate because scenario repricing does not establish a statistical probability distribution. The implementation and documentation were corrected to describe these values as sensitivity scenarios rather than statistically calibrated confidence intervals.
 
 Final implementation decisions and reported test results were checked against the running application.
+
